@@ -63,7 +63,12 @@
         "highlight": "De volgende generatie engineers voorbereiden om AI-native te werken"
       },
       "nike": {
-        "description": "Delivery Manager voor software en third-party vendor solutions bij Nike EMEA, met 3 vendors voor zowel staffing als nearshore teams, verantwoordelijk voor integratie en delivery over interne en externe teams. Leidde 9 teams (90 mensen, 80+ engineers) die kritieke platform services leverden voor miljoenen klanten in Europa. Creëerde nieuwe teams georiënteerd rond de business, waarmee business en IT op elkaar werden afgestemd, en presenteerde business cases op boardniveau. Gaf interne en externe workshops over Agile, DevOps en AI om delivery te schalen en lead times te verbeteren.",
+        "description": "Delivery Manager voor software en third-party vendor solutions bij Nike EMEA, met 3 vendors voor zowel staffing als nearshore teams, verantwoordelijk voor integratie en delivery over interne en externe teams. Leidde 9 teams (90 mensen, 80+ engineers) die kritieke platform services leverden voor miljoenen klanten in Europa. Creëerde nieuwe teams georiënteerd rond de business, waarmee business en IT op elkaar werden afgestemd, en presenteerde business cases op boardniveau. Gaf interne en externe workshops over Agile, DevOps en AI om delivery te schalen en lead times te verbeteren. Leidde grote programma's onder Prince2-achtige governance, waaronder wereldwijde implementaties van warehouse management systemen en de migratie van de SAP-backbone naar SAP S/4HANA. Verantwoordelijk voor delivery en aftercare, inclusief incident- en problem management.",
+        "bullets": {
+          "programme": "Programmagovernance: Prince2-achtige delivery van wereldwijde warehouse management system-implementaties en de SAP S/4HANA-backbonemigratie",
+          "service": "Service management: eigenaarschap van delivery en aftercare, inclusief incident- en problem management",
+          "agile": "Agile delivery: dezelfde projectmanagementpraktijken (planning, risico, stakeholder-, change- en rapportagemanagement) toegepast in agile teams"
+        },
         "impact": "Impact",
         "highlight": "Leidde 9 teams en 90 mensen (80+ engineers); stuurde 3 vendors aan voor staffing en nearshore delivery"
       },
@@ -78,7 +83,7 @@
         "highlight": "Verbeterde deployment frequentie met 300%, reduceerde lead time met 60%"
       },
       "inThePocket": {
-        "description": "Leidde cross-functionele agile teams die digitale oplossingen leverden voor Fortune 500 klanten, consistent op tijd en onder budget. Creëerde en staffte 2 nieuwe teams van nul om legacy applicaties te leveren en over te nemen, en presenteerde business cases op boardniveau. Was Architect voor banking en luchtvaart oplossingen en ontwierp veilige en schaalbare cloud infrastructuren voor mission-critical applicaties.",
+        "description": "Leidde cross-functionele agile teams die digitale oplossingen leverden voor Fortune 500 klanten, consistent op tijd en onder budget. Creëerde en staffte 2 nieuwe teams van nul om legacy applicaties te leveren en over te nemen, en presenteerde business cases op boardniveau. Was Architect voor banking en luchtvaart oplossingen en ontwierp veilige en schaalbare cloud infrastructuren voor mission-critical applicaties. Verantwoordelijk voor delivery en aftercare, inclusief incident- en problem management.",
         "businessImpact": "Business Impact",
         "highlight": "Beheerde €2M+ project portfolio met 98% client satisfaction rate"
       },
@@ -93,7 +98,8 @@
           "platform": "Platform: de volledige KBC BE IT-omgeving, 20.000 repositories, draait op GitHub als één platform",
           "adoption": "Adoptie: platform adoptie en developer experience bij de engineering teams",
           "devops": "Delivery: DevOps transformatie-initiatieven bij de engineering teams",
-          "board": "Governance: business cases gepresenteerd op boardniveau"
+          "board": "Governance: business cases gepresenteerd op boardniveau",
+          "service": "Service management: change enablement structureel toegepast in platform delivery, naast incident- en problem management"
         },
         "impact": "Resultaten",
         "highlight": "Betere samenwerking tussen teams, meer teamgeluk en betere delivery"
@@ -111,7 +117,7 @@
         "description": "Cross-platform mobile developer gespecialiseerd in Windows Phone/UWP (C#), met bijdragen aan Android (Java) en iOS (Objective-C) applicaties."
       },
       "supportEngineer": {
-        "description": "Evolueerde van customer support naar infrastructure management, waarbij expertise in Azure cloud services werd opgebouwd en DevOps fundamenten werden gelegd.",
+        "description": "Evolueerde van customer support naar infrastructuurbeheer, bouwde expertise op in Azure cloud services en legde de DevOps-basis. Deed incident- en problem management voor een digitaal publishing-platform.",
         "cloudPioneer": "Cloud Pionier",
         "highlight": "Vroege Azure adopter, bouwde schaalbaar digital publishing platform"
       }
@@ -141,7 +147,9 @@
         "vendor": "Vendor Management",
         "azure": "Cloud (Azure) Architectuur",
         "ai": "AI in de SDLC",
-        "exec": "Business Cases & Executive Reporting"
+        "exec": "Business Cases & Executive Reporting",
+        "programme": "Programmadelivery (Prince2-achtige governance, Agile)",
+        "service": "Service management (ITIL: incident, problem, change)"
       },
       "technical": {
         "title": "Technical Stack"
@@ -155,4 +163,4 @@
       }
     }
   }
-}
+}
