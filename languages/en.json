@@ -63,7 +63,12 @@
         "highlight": "Preparing the next generation of engineers to work AI-natively"
       },
       "nike": {
-        "description": "Delivery Manager for software and third-party vendor solutions at Nike EMEA, working with 3 vendors covering both staffing and nearshore teams, and responsible for integration and delivery across internal and external teams. Led 9 teams (90 people, 80+ engineers) delivering critical platform services for millions of customers across Europe. Created new teams oriented around the business, aligning business and IT, and presented business cases at board level. Ran internal and external workshops on Agile, DevOps and AI to scale delivery and improve lead times.",
+        "description": "Delivery Manager for software and third-party vendor solutions at Nike EMEA, working with 3 vendors covering both staffing and nearshore teams, and responsible for integration and delivery across internal and external teams. Led 9 teams (90 people, 80+ engineers) delivering critical platform services for millions of customers across Europe. Created new teams oriented around the business, aligning business and IT, and presented business cases at board level. Ran internal and external workshops on Agile, DevOps and AI to scale delivery and improve lead times. Ran large programmes under Prince2-style governance, including global warehouse management system implementations and the migration of the SAP backbone to SAP S/4HANA. Responsible for delivery and aftercare, including incident and problem management.",
+        "bullets": {
+          "programme": "Programme governance: Prince2-style delivery of global warehouse management system implementations and the SAP S/4HANA backbone migration",
+          "service": "Service management: delivery and aftercare ownership, including incident and problem management",
+          "agile": "Agile delivery: applying the same project management practices (planning, risk, stakeholder, change and reporting) in agile teams"
+        },
         "impact": "Impact",
         "highlight": "Led 9 teams and 90 people (80+ engineers); steered 3 vendors for staffing and nearshore delivery"
       },
@@ -78,7 +83,7 @@
         "highlight": "Improved deployment frequency by 300%, reduced lead time by 60%"
       },
       "inThePocket": {
-        "description": "Led cross-functional agile teams delivering digital solutions for Fortune 500 clients, consistently on time and under budget. Created and staffed 2 new teams from scratch to deliver and take over legacy applications, and presented business cases at board level. Served as Architect for banking and aerospace solutions, designing secure and scalable cloud infrastructures for mission-critical applications.",
+        "description": "Led cross-functional agile teams delivering digital solutions for Fortune 500 clients, consistently on time and under budget. Created and staffed 2 new teams from scratch to deliver and take over legacy applications, and presented business cases at board level. Served as Architect for banking and aerospace solutions, designing secure and scalable cloud infrastructures for mission-critical applications. Owned delivery and aftercare, including incident and problem management.",
         "businessImpact": "Business Impact",
         "highlight": "Managed €2M+ project portfolio with 98% client satisfaction rate"
       },
@@ -93,7 +98,8 @@
           "platform": "Platform: the whole KBC BE IT landscape, 20,000 repositories, runs on GitHub as a single platform",
           "adoption": "Adoption: platform adoption and developer experience across engineering teams",
           "devops": "Delivery: DevOps transformation initiatives across engineering teams",
-          "board": "Governance: business cases presented at board level"
+          "board": "Governance: business cases presented at board level",
+          "service": "Service management: change enablement applied structurally across platform delivery, alongside incident and problem management"
         },
         "impact": "Results",
         "highlight": "Improved team collaboration, team happiness and delivery"
@@ -111,7 +117,7 @@
         "description": "Cross-platform mobile developer specializing in Windows Phone/UWP (C#), with contributions to Android (Java) and iOS (Objective-C) applications."
       },
       "supportEngineer": {
-        "description": "Evolved from customer support to infrastructure management, gaining expertise in Azure cloud services and establishing DevOps foundations.",
+        "description": "Evolved from customer support to infrastructure management, gaining expertise in Azure cloud services and establishing DevOps foundations. Handled incident and problem management for a digital publishing platform.",
         "cloudPioneer": "Cloud Pioneer",
         "highlight": "Early Azure adopter, built scalable digital publishing platform"
       }
@@ -141,7 +147,9 @@
         "vendor": "Vendor Management",
         "azure": "Cloud (Azure) Architecture",
         "ai": "AI in the SDLC",
-        "exec": "Business Cases & Executive Reporting"
+        "exec": "Business Cases & Executive Reporting",
+        "programme": "Programme Delivery (Prince2-style governance, Agile)",
+        "service": "Service Management (ITIL: incident, problem, change)"
       },
       "technical": {
         "title": "Technical Stack"
@@ -155,4 +163,4 @@
       }
     }
   }
-}
+}
